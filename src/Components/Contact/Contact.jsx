@@ -30,7 +30,7 @@ const Contact = () => {
         id="scroll-container"
       >
         <div className="contact-copy" data-scroll-section>
-          <span>Project Inquires</span>
+          <span>Consultas de proyectos</span>
           <br />
           <br />
           <p>
@@ -38,14 +38,14 @@ const Contact = () => {
             nam?
           </p>
           <br />
-          <a href="#">contact@boring.studio</a>
+          <a href="#">contacto@boring.studio</a>
           <br />
           <br />
           <br />
-          <p>Opening times : Mon–Fri, 10–18</p>
+          <p>Horario de atención : Lun–Vie, 10–18</p>
           <br />
           <br />
-          <span>Networks</span>
+          <span>Redes</span>
           <br />
           <br />
           <a href="#">Twitter</a>
@@ -56,16 +56,15 @@ const Contact = () => {
           <br />
           <br />
           <br />
-          <span>Our Workplace</span>
+          <span>Nuestro lugar de trabajo</span>
           <br />
           <br />
           <p>Toronto 0982</p>
-          <p>0912 King street</p>
+          <p>Calle King 0912</p>
           <p>Toronto CA</p>
           <br />
           <span id="copyright">
-            Unusual Designs is a creative studio <br /> Toronto, CA © 2023 ALL
-            RIGHTS RESERVED.
+            Diseños Inusuales es un estudio creativo <br /> Toronto, CA © 2023 TODOS LOS DERECHOS RESERVADOS.
           </span>
         </div>
       </section>

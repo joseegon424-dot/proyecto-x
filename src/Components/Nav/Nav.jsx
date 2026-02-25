@@ -11,19 +11,19 @@ const Nav = () => {
       </div>
       <div className="nav-items">
         <div className="nav-item">
-          <Link to="/">• Home</Link>
+          <Link to="/">• Inicio</Link>
         </div>
         <div className="nav-item">
-          <Link to="/projects">• Portfolio</Link>
+          <Link to="/projects">• Portafolio</Link>
         </div>
         <div className="nav-item">
-          <Link to="/about">• About Us</Link>
+          <Link to="/about">• Sobre nosotros</Link>
         </div>
         <div className="nav-item">
-          <Link to="/careers">• Careers</Link>
+          <Link to="/careers">• Carreras</Link>
         </div>
         <div className="nav-item">
-          <Link to="/contact">• Contact</Link>
+          <Link to="/contact">• Contacto</Link>
         </div>
       </div>
     </div>

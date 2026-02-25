@@ -60,7 +60,7 @@ const About = () => {
         <section className="about-us" data-scroll-section>
           <div className="about-us-copy">
             <div className="about-us-copy-p">
-              <span>About Us</span>
+              <span>Sobre nosotros</span>
               <br />
               <p>
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit.
@@ -80,13 +80,13 @@ const About = () => {
               <br />
             </div>
             <div className="about-us-copy-p">
-              <span>Unusual Designs</span>
-              <span>Digital Creative Studio</span>
+              <span>Diseños Inusuales</span>
+              <span>Estudio Creativo Digital</span>
               <span>Toronto 0982</span>
-              <span>0912 King street</span>
+              <span>Calle King 0912</span>
               <br />
               <span>
-                <a href="#">hi@boring.studio</a>
+                <a href="#">hola@boring.studio</a>
               </span>
             </div>
           </div>
@@ -104,7 +104,7 @@ const About = () => {
                 <h1 className="num">1</h1>
               </div>
               <div className="sitcky-content-h1">
-                <h1>Design:</h1>
+                <h1>Diseño:</h1>
                 <h1>
                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero
                   nulla aliquam tempore totam quo quas tempora ut exercitationem
@@ -119,7 +119,7 @@ const About = () => {
                 <h1 className="num">2</h1>
               </div>
               <div className="sitcky-content-h1">
-                <h1>Development:</h1>
+                <h1>Desarrollo:</h1>
                 <h1>
                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Non
                   temporibus, iste magni voluptatum quas earum aut minima
@@ -138,7 +138,7 @@ const About = () => {
 
         <section className="more-clients" data-scroll-section>
           <div className="more-clients-h1">
-            <h1>We've worked with</h1>
+            <h1>Hemos trabajado con</h1>
           </div>
           <div className="more-clients-logos">
             <div className="more-clients-logo">LOGO 1</div>
@@ -159,17 +159,17 @@ const About = () => {
           </div>
           <div className="about-us-copy">
             <div className="about-us-copy-p">
-              <span>Unusual Designs</span>
-              <span>Digital Creative Studio</span>
+              <span>Diseños Inusuales</span>
+              <span>Estudio Creativo Digital</span>
               <span>Toronto 0982</span>
-              <span>0912 King street</span>
+              <span>Calle King 0912</span>
               <br />
               <span>
-                <a href="#">hi@boring.studio</a>
+                <a href="#">hola@boring.studio</a>
               </span>
             </div>
             <div className="about-us-copy-h1">
-              <h1 id="office">Workplace</h1>
+              <h1 id="office">Lugar de trabajo</h1>
             </div>
           </div>
         </section>
@@ -178,11 +178,11 @@ const About = () => {
           <div className="footer-copy">
             <div className="footer-copy-h1">
               <a href="#">
-                <h1>Contact</h1>
+                <h1>Contacto</h1>
               </a>
             </div>
             <div className="footer-copy-text">
-              <p>Digital creative studio</p>
+              <p>Estudio creativo digital</p>
               <br />
               <p>
                 <a href="#">Twitter</a> • <a href="#">Instagram</a> •{" "}
